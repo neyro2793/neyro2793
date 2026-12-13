@@ -16,9 +16,9 @@
     &nbsp;·&nbsp;
     <a href="https://github.com/neyro2793">GitHub</a>
     &nbsp;·&nbsp;
-    <a href="#04--featured-projects">Projects</a>
+    <a href="https://neyro-portfolio.vercel.app/#projects">Projects</a>
     &nbsp;·&nbsp;
-    <a href="#03--technology-stack">Stack</a>
+    <a href="https://neyro-portfolio.vercel.app/#skills">Stack</a>
     <br />
     <sub>Portfolio — live at neyro-portfolio.vercel.app</sub>
   </p>
