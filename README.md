@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="NEYRO. — Aspiring Full-Stack Developer. BUILD. LEARN. CREATE." width="100%" />
+  <img src="https://raw.githubusercontent.com/neyro2793/neyro2793/main/assets/banner.svg?v=2" alt="NEYRO. — Aspiring Full-Stack Developer. BUILD. LEARN. CREATE." width="100%" />
 </div>
 
 <br />
