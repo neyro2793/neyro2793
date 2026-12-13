@@ -43,7 +43,7 @@ I care about clean structure, readable code, and details that hold up on a secon
 ## 03 — Technology stack
 
 <div align="center">
-  <img src="assets/stack.svg" alt="Stack index: shipping Flutter, Dart, Kotlin, Supabase; building with TypeScript, React, Next.js, Tailwind CSS; exploring Node.js, Python, PHP, MySQL, PostgreSQL; daily tools Git, GitHub, VS Code, Qoder." width="100%" />
+  <img src="https://raw.githubusercontent.com/neyro2793/neyro2793/main/assets/stack.svg?v=2" alt="Stack index: shipping Flutter, Dart, Kotlin, Supabase; building with TypeScript, React, Next.js, Tailwind CSS; exploring Node.js, Python, PHP, MySQL, PostgreSQL; daily tools Git, GitHub, VS Code, Qoder." width="100%" />
 </div>
 
 <sub>Labels describe how each tool is used right now. No percentages, no invented proficiency levels.</sub>
