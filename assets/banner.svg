@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" fill="none" role="img" aria-labelledby="bannerTitle bannerDesc">
+  <title id="bannerTitle">NEYRO. — Aspiring Full-Stack Developer</title>
+  <desc id="bannerDesc">A midnight banner with the NEYRO wordmark, the line Build. Learn. Create., and an orbital N specimen.</desc>
+  <defs>
+    <pattern id="bannerGrid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" stroke="#F8FAFC" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="violetGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.24"/>
+      <stop offset="0.62" stop-color="#8B5CF6" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cyanGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.14"/>
+      <stop offset="0.7" stop-color="#22D3EE" stop-opacity="0.03"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topline" x1="0" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8B5CF6" stop-opacity="0.9"/>
+      <stop offset="0.55" stop-color="#22D3EE" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="divider" x1="0" y1="0" x2="0" y2="224" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FAFC" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#F8FAFC" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#F8FAFC" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="320" fill="#08090D"/>
+  <rect width="1280" height="320" fill="url(#bannerGrid)"/>
+  <circle cx="1108" cy="10" r="420" fill="url(#violetGlow)"/>
+  <circle cx="760" cy="336" r="360" fill="url(#cyanGlow)"/>
+  <rect width="1280" height="2" fill="url(#topline)"/>
+
+  <rect x="0.5" y="0.5" width="1279" height="319" stroke="#F8FAFC" stroke-opacity="0.08"/>
+
+  <rect x="64" y="54" width="72" height="72" rx="18" fill="#101116" stroke="#F8FAFC" stroke-opacity="0.14"/>
+  <text x="100" y="106" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="46" fill="#F8FAFC">N</text>
+  <circle cx="124" cy="104" r="3.4" fill="#8B5CF6"/>
+
+  <text x="162" y="106" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-2.2" fill="#F8FAFC">NEYRO<tspan fill="#8B5CF6">.</tspan></text>
+
+  <text x="64" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="4.6" fill="#A78BFA">ASPIRING FULL-STACK DEVELOPER</text>
+
+  <path d="M64 202H196" stroke="#F8FAFC" stroke-opacity="0.14"/>
+  <text x="64" y="242" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="24" font-weight="600" letter-spacing="5.2" fill="#F8FAFC" fill-opacity="0.92">BUILD. LEARN. CREATE.</text>
+
+  <text x="64" y="284" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="2.6" fill="#94A3B8">GITHUB.COM/NEYRO2793</text>
+  <text x="372" y="284" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="2.6" fill="#94A3B8" fill-opacity="0.72">PORTFOLIO / IN DEVELOPMENT</text>
+
+  <path d="M820 48V272" stroke="url(#divider)"/>
+
+  <text x="884" y="62" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="2.6" fill="#94A3B8">FIG. 01 / STUDY</text>
+  <text x="1216" y="62" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="2.6" fill="#94A3B8">SPECIMEN — N.</text>
+
+  <circle cx="1050" cy="160" r="118" stroke="#F8FAFC" stroke-opacity="0.08"/>
+  <circle cx="1050" cy="160" r="96" stroke="#F8FAFC" stroke-opacity="0.2" stroke-dasharray="3 7"/>
+  <circle cx="1050" cy="160" r="64" stroke="#F8FAFC" stroke-opacity="0.1"/>
+  <path d="M1050 42V278" stroke="#F8FAFC" stroke-opacity="0.07"/>
+  <path d="M932 160H1168" stroke="#F8FAFC" stroke-opacity="0.07"/>
+
+  <circle cx="1050" cy="42" r="4" fill="#8B5CF6"/>
+  <circle cx="1050" cy="42" r="8" stroke="#8B5CF6" stroke-opacity="0.35"/>
+  <circle cx="1136" cy="207" r="2.8" fill="#22D3EE"/>
+  <circle cx="969" cy="228" r="2.2" fill="#F8FAFC" fill-opacity="0.55"/>
+
+  <text x="1050" y="194" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="96" letter-spacing="-5" fill="#F8FAFC">N</text>
+  <circle cx="1094" cy="188" r="6" fill="#8B5CF6"/>
+
+  <text x="1050" y="220" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="2.8" fill="#94A3B8">IN PROGRESS</text>
+  <text x="1216" y="284" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="2.6" fill="#94A3B8" fill-opacity="0.72">CODE · CREATIVITY · PURPOSE</text>
+</svg>

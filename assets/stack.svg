@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480" fill="none" role="img" aria-labelledby="stackTitle stackDesc">
+  <title id="stackTitle">NEYRO. stack index</title>
+  <desc id="stackDesc">Shipping: Flutter, Dart, Kotlin, Supabase. Building: TypeScript, React, Next.js, Tailwind CSS. Exploring: Node.js, Python, PHP, MySQL, PostgreSQL. Daily: Git, GitHub, VS Code, Qoder.</desc>
+  <defs>
+    <pattern id="stackGrid" width="56" height="56" patternUnits="userSpaceOnUse">
+      <path d="M56 0H0V56" stroke="#F8FAFC" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="stackGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.13"/>
+      <stop offset="0.7" stop-color="#8B5CF6" stop-opacity="0.02"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="stackRule" x1="0" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FAFC" stop-opacity="0.03"/>
+      <stop offset="0.5" stop-color="#F8FAFC" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#F8FAFC" stop-opacity="0.03"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="480" rx="24" fill="#101116"/>
+  <rect width="1280" height="480" rx="24" fill="url(#stackGrid)"/>
+  <circle cx="1110" cy="30" r="340" fill="url(#stackGlow)"/>
+  <rect x="0.5" y="0.5" width="1279" height="479" rx="23.5" stroke="#F8FAFC" stroke-opacity="0.09"/>
+
+  <text x="56" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="3" fill="#94A3B8">/ STACK INDEX</text>
+  <text x="1224" y="60" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="2.2" fill="#94A3B8" fill-opacity="0.8">HONEST LABELS ONLY</text>
+  <path d="M56 84H1224" stroke="#F8FAFC" stroke-opacity="0.09"/>
+
+  <g>
+    <text x="56" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.6" fill="#A78BFA">01</text>
+    <text x="98" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="2.6" fill="#94A3B8">SHIPPING</text>
+    <text x="300" y="128" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="21" fill="#F8FAFC">Flutter · Dart · Kotlin · Supabase</text>
+    <text x="300" y="154" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">Used in CAPIZ CONNECT and NEXDROP</text>
+  </g>
+  <path d="M56 176H1224" stroke="url(#stackRule)"/>
+
+  <g>
+    <text x="56" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.6" fill="#A78BFA">02</text>
+    <text x="98" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="2.6" fill="#94A3B8">BUILDING</text>
+    <text x="300" y="220" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="21" fill="#F8FAFC">TypeScript · React · Next.js · Tailwind CSS</text>
+    <text x="300" y="246" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">HTML · CSS · JavaScript — the new NEYRO. portfolio, in progress</text>
+  </g>
+  <path d="M56 268H1224" stroke="url(#stackRule)"/>
+
+  <g>
+    <text x="56" y="310" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.6" fill="#A78BFA">03</text>
+    <text x="98" y="310" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="2.6" fill="#94A3B8">EXPLORING</text>
+    <text x="300" y="312" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="21" fill="#F8FAFC">Node.js · Python · PHP · MySQL · PostgreSQL</text>
+    <text x="300" y="338" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">Practising the fundamentals — not claiming expertise</text>
+  </g>
+  <path d="M56 360H1224" stroke="url(#stackRule)"/>
+
+  <g>
+    <text x="56" y="402" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.6" fill="#A78BFA">04</text>
+    <text x="98" y="402" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="2.6" fill="#94A3B8">DAILY</text>
+    <text x="300" y="404" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="21" fill="#F8FAFC">Git · GitHub · VS Code · Qoder</text>
+    <text x="300" y="430" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">The tools behind the commits</text>
+  </g>
+
+  <path d="M56 446H1224" stroke="#F8FAFC" stroke-opacity="0.09"/>
+  <text x="56" y="466" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" fill="#94A3B8">No percentages. No invented proficiency levels.</text>
+  <text x="1224" y="466" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="2.4" fill="#22D3EE" fill-opacity="0.8">UPDATED WITH THE WORK</text>
+</svg>

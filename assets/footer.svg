@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="96" viewBox="0 0 1280 96" fill="none" role="img" aria-labelledby="footerTitle footerDesc">
+  <title id="footerTitle">NEYRO. — Always learning. Always building.</title>
+  <desc id="footerDesc">A minimal footer with the NEYRO wordmark, the closing line, and the GitHub handle.</desc>
+  <defs>
+    <linearGradient id="footerRule" x1="0" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8B5CF6" stop-opacity="0.5"/>
+      <stop offset="0.5" stop-color="#22D3EE" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="96" fill="#08090D"/>
+  <path d="M0 0.5H1280" stroke="url(#footerRule)"/>
+  <text x="64" y="56" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="-0.8" fill="#F8FAFC">NEYRO<tspan fill="#8B5CF6">.</tspan></text>
+  <text x="1216" y="50" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="24" fill="#F8FAFC" fill-opacity="0.78">Always learning. Always building.</text>
+  <text x="1216" y="72" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="2.4" fill="#94A3B8">GITHUB / NEYRO2793</text>
+</svg>
