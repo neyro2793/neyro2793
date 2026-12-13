@@ -5,9 +5,10 @@
 <br />
 
 <div align="center">
+  <sub>01 — INTRODUCTION</sub>
   <h1>Hey, I'm Neyro.</h1>
   <p>
-    An aspiring full-stack developer building practical software and modern web experiences —
+    An aspiring full-stack developer building practical software, mobile apps, and modern web experiences —
     and learning in public while doing it.
   </p>
   <p>
@@ -15,9 +16,9 @@
     &nbsp;·&nbsp;
     <a href="https://github.com/neyro2793">GitHub</a>
     &nbsp;·&nbsp;
-    <a href="#featured-projects">Projects</a>
+    <a href="#04--featured-projects">Projects</a>
     &nbsp;·&nbsp;
-    <a href="#technology-stack">Stack</a>
+    <a href="#03--technology-stack">Stack</a>
     <br />
     <sub>Portfolio — live at neyro-portfolio.vercel.app</sub>
   </p>
@@ -25,7 +26,7 @@
 
 ---
 
-## About me
+## 02 — About me
 
 I'm early in my development journey, and I'm keeping the work honest.
 
@@ -39,7 +40,7 @@ I care about clean structure, readable code, and details that hold up on a secon
 | **CAPIZ CONNECT** — a real community guide, in beta   | TypeScript, React, and Next.js in depth               |
 | **NEXDROP** — local file transfer between phones      | Flutter, Dart, and better Android engineering         |
 
-## Technology stack
+## 03 — Technology stack
 
 <div align="center">
   <img src="assets/stack.svg" alt="Stack index: shipping Flutter, Dart, Kotlin, Supabase; building with TypeScript, React, Next.js, Tailwind CSS; exploring Node.js, Python, PHP, MySQL, PostgreSQL; daily tools Git, GitHub, VS Code, Qoder." width="100%" />
@@ -47,7 +48,7 @@ I care about clean structure, readable code, and details that hold up on a secon
 
 <sub>Labels describe how each tool is used right now. No percentages, no invented proficiency levels.</sub>
 
-## Featured projects
+## 04 — Featured projects
 
 <table>
   <tr>
@@ -110,7 +111,14 @@ I care about clean structure, readable code, and details that hold up on a secon
   </tr>
 </table>
 
-## The record
+## 05 — Current focus
+
+- **Active now** — building real projects: CAPIZ CONNECT and NEXDROP are the current proving grounds.
+- **Ongoing** — learning the full stack: frontend first, then APIs, authentication, and data modelling.
+- **Next up** — open-source readiness: reading repositories and preparing a first meaningful contribution.
+- **Exploring** — a portfolio that feels like me: thoughtful motion, honest content, no borrowed achievements.
+
+## 06 — GitHub activity
 
 This profile is new, and the record is small on purpose. Three public projects — two shipped
 as working Android builds and one live production website. Every repository, release, and
@@ -121,7 +129,7 @@ Live activity lives on GitHub itself:
 
 **[View my contribution activity →](https://github.com/neyro2793)**
 
-## Connect
+## 07 — Connect
 
 - **GitHub** — [@neyro2793](https://github.com/neyro2793)
 - **Portfolio** — [neyro-portfolio.vercel.app](https://neyro-portfolio.vercel.app)
